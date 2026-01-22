@@ -1,2 +1,2 @@
 # javaFundamental
-Este reporistorio es de micurso fundamental de Java
+Este repositorio es de mi curso fundamental de Java
